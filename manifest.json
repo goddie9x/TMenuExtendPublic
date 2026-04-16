@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "TMenuExtend",
+  "version": "1.2",
+  "description": "Tiện ích mở rộng menu chuột phải: Tìm ảnh Google và Tóm tắt AI đa nền tảng.",
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://api.mistral.ai/*",
+    "https://api.openai.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
